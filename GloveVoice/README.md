@@ -13,7 +13,7 @@ Receives a gesture phrase over local Wi-Fi, shows it in your language and speaks
 
 Glove Voice turns the glove's Wi-Fi messages into something a listener can read and hear. The glove sends only a short English phrase; the app does the rest on the phone: translation from a bundled table, speech with Android text-to-speech, and a local history. Nothing leaves the device and no internet connection is needed.
 
-![The glove and the phone showing I AM DEAF in Kannada](../docs/images/glove-laptop-demo.jpg)
+![The glove and the phone showing I AM DEAF in Kannada](../docs/images/glove-1.jpg)
 
 ## Features
 
