@@ -112,7 +112,7 @@ Each flex divider is `3V3 → 10 kΩ → junction → flex sensor → GND`. All 
 ![Wiring diagram](docs/images/circuit-diagram.jpg)
 
 <p align="center">
-<img src="docs/images/glove-top.jpg" alt="Glove top view" width="48%"> <img src="docs/images/glove-phone.jpg" alt="Glove next to the phone" width="30%">
+<img src="docs/images/glove-3.jpg" alt="Glove top view" width="48%"> <img src="docs/images/glove-2.jpg" alt="Glove next to the phone" width="30%">
 </p>
 
 ## Firmware
