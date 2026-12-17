@@ -14,7 +14,7 @@
 
 An Experiential Learning project at **RV College of Engineering, Bengaluru** (Academic Year 2026–27), by Team NXT. Four flex sensors and an MPU6050 motion sensor on a fabric glove are read by an **ESP32**, which recognises a hand pose and publishes a phrase over its own Wi-Fi network. The companion Android app, [**Glove Voice**](GloveVoice/), shows the phrase in the listener's language, speaks it aloud and keeps a history. No camera, cloud service or internet connection is needed.
 
-![Prototype glove with the Glove Voice app showing PLEASE HELP ME in Kannada](docs/images/hero-demo.jpg)
+![Prototype glove with the Glove Voice app showing PLEASE HELP ME in Kannada](docs/images/glove-4.jpg)
 
 ## Why this exists
 
